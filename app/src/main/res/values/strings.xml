@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">V20 电视盒子</string>
+    <string name="brand">客厅盒子</string>
+    <string name="settings">设置</string>
+    <string name="status_idle">荣耀 V20</string>
+    <string name="hint_bar">方向键移动 · OK 打开 · 长按 OK 或菜单键管理应用</string>
+    <string name="empty_tip">还没有可启动的应用</string>
+</resources>
